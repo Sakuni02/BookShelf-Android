@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">BookShelf</string>
+    <string name="title">BookShelf</string>
+    <string name="header_text1">Username</string>
+    <string name="header_text2">user@example.com</string>
+    <string name="menu1">Home</string>
+    <string name="menu2">Book Listing</string>
+    <string name="menu3">Cart</string>
+    <string name="menu4">About</string>
+    <string name="menu5">Logout</string>
+
+    <!--    Home view texts-->
+    <string name="home_text1">Welcome back, Reader</string>
+    <string name="home_text2">Search books ...</string>
+    <string name="home_text3">Discover New Titles</string>
+    <string name="home_text4">Explore the shelves</string>
+    <string name="home_text5">Bestsellers</string>
+    <string name="home_text6">Genres</string>
+
+    <!--    Cart view texts-->
+    <string name="cart_text1">Back</string>
+    <string name="cart_text2">Checkout</string>
+    <string name="cart_text3">Total</string>
+
+    <!--    booklisting view texts-->
+    <string name="list_text1">Add New Book</string>
+    <string name="list_text2">Enter book title</string>
+    <string name="list_text3">Enter author name</string>
+    <string name="list_text4">Enter price in LKR</string>
+    <string name="list_text5">Title</string>
+    <string name="list_text6">Author</string>
+    <string name="list_text7">Price</string>
+    <string name="list_text8">Condition</string>
+    <string name="list_text9">Quantity</string>
+    <string name="list_text10">Category</string>
+    <!--    <string name="list_text11">1</string>-->
+    <string name="list_text12">New</string>
+    <string name="list_text13">Second Hand</string>
+    <string name="list_text14">Upload images</string>
+    <string name="list_text15">Add Book</string>
+    <string name="list_text16">Description</string>
+    <string name="list_text17">Your book description goes here</string>
+
+    <!--    SignIn view texts-->
+    <string name="signin_text1">Discover new reads today!</string>
+    <string name="signin_text2">Email</string>
+    <string name="signin_text3">Password</string>
+    <string name="signin_text4">Signin</string>
+    <string name="signin_text5">Register</string>
+
+    <!--    SignUp view texts-->
+    <string name="signup_text1">First Name</string>
+    <string name="signup_text2">Last Name</string>
+    <string name="signup_text3">Contact Number</string>
+    <string name="signup_text4">Get Started</string>
+    <string name="signup_text5">Already have an acoount</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
